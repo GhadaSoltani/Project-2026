@@ -1,0 +1,351 @@
+﻿ID client;Raison sociale;Activité;Catégorie;Gouvernorat;Latitude;Longitude;Note;Avis;Site web;Email;Téléphone
+OB-00000;ATB siège;bank;Bank;SFAX;34.7312547;10.7623939;2.4;;;;+216 74 225 142
+OB-00001;Global Auto Services;auto repair;Auto machine shop;TUNIS;36.8120333;10.1645415;5.0;;;;+216 27 841 138
+OB-00002;Opera service;electronics store;Electronics store;BIZERTE;37.271546;9.8692742;;;;;+216 22 845 138
+OB-00003;SOCIETE PROSYSTEMS TUNISIE;société;Corporate office;ARIANA;36.8617171;10.1645755;5.0;;http://www.prosystems.com.tn/;;+216 70 853 243
+OB-00004;"Permis Alpha B ""Driving scool """;driving school;Driving school;BEN AROUS;36.7339374;10.3153902;5.0;;https://www.permisalphab.com/;;+216 23 614 616
+OB-00005;Diesel Bouzid Houcine Chouaibi;auto repair;Mechanic;SIDI BOUZID;35.0374457;9.4933999;;;;;+216 98 204 357
+OB-00006;KA gym;gym;Gym;SFAX;34.7902935;10.7447731;5.0;;;;+216 25 293 744
+OB-00007;Tunisia Tec;electronics store;Electronics store;TUNIS;36.8342844;10.1181201;5.0;;;;+216 98 208 054
+OB-00008;Dr El Ezzi Aliالدكتور علي العزي;dentist;Dental clinic;GABES;33.8848391;10.1010015;5.0;;;;+216 75 222 059
+OB-00009;L'espadon baghdadi;cafe;Restaurant;MAHDIA;35.5119836;11.052231;4.9;10.0;;;+216 42 360 300
+OB-00010;Entreprise Lassoued de Peinture;société;Corporate office;GABES;33.9128375;10.0841719;5.0;;;;+216 75 278 048
+OB-00011;Codex Atlas Vision;marketing agency;Marketing agency;BEN AROUS;36.7306452;10.338042;5.0;;http://codexatlasvision.com/;;+216 98 618 145
+OB-00012;Meubles occasions souhayel;furniture store;Home goods store;BEN AROUS;36.734399;10.206996;4.7;;https://www.facebook.com/Atheth.mourouj?mibextid=ZbWKwL;;+216 27 321 145
+OB-00013;kartello;furniture store;Furniture store;MANOUBA;36.8847283;10.1165973;4.0;;;;+216 52 753 275
+OB-00014;PATISSERIE MME REKIK;supermarket;Pastry shop;SFAX;34.7636371;10.7284187;4.6;;http://www.patisserierekik.com/;;+216 25 265 510
+OB-00015;Notaire maitre Batti Jamel eddine عدل إشهاد الأستاذ جمال الدين البطي;consulting firm;Notary public;BIZERTE;37.2781341;9.8748808;5.0;;;;+216 95 356 868
+OB-00016;jardin d'enfants Discovery;school;Kindergarten;BEN AROUS;36.742505;10.2515436;4.0;;;;+216 24 842 330
+OB-00017;Dhaoui Electromenager Monastir;société;Wholesaler household appliances;MONASTIR;35.7665309;10.8136131;4.5;4.0;https://dhaoui.tn/;"monastir@dhaoui.tn; sousse@dhaoui.tn; jemmel@dhaoui.tn; benihassen@dhaoui.tn";+216 99 256 000
+OB-00018;Camaïeu Tunis;clothing store;Women's clothing store;TUNIS;36.8037715;10.1825666;2.8;;http://www.camaieu.fr/m/1556/TUNISIE;;+216 71 256 627
+OB-00019;Cabinet Meissa Maghzaoui;clinic;Psychotherapist;GABES;33.8849054;10.0999016;4.6;9.0;https://www.nlpinstitutes.net/fr/meissamaghzaoui;contact@inici.net;+216 22 903 943
+OB-00020;Agence Volkswagen  Agence Gabès;entreprise;Automotive;GABES;33.8556262;10.106488;3.7;;;;+216 29 700 525
+OB-00021;M.A.E ASSURANCEتعاونية التعليم;insurance company;Insurance company;ZAGHOUAN;36.4092245;10.1423348;;;;;+216 93 699 690
+OB-00022;SIMAC TUNISIE;entreprise;Computer consultant;TUNIS;36.7980678;10.1791316;3.8;;http://www.simac.tn/;;+216 71 329 616
+OB-00023;Clinique Essalem Sousse;pharmacy;Medical clinic;SOUSSE;35.8394303;10.6211336;3.6;;http://www.cliniqueessalem.com/;;+216 73 210 375
+OB-00024;MY HOME;accounting firm;Accountant;SOUSSE;35.8313918;10.629059;;;;;+216 73 201 066
+OB-00025;Hier encore;furniture store;Furniture store;BEN AROUS;36.7370915;10.2109977;;;;;+216 23 710 311
+OB-00026;The Sunny Beans;restaurant;Korean restaurant;ARIANA;36.8421007;10.1677755;3.9;;;;+216 50 398 080
+OB-00027;Pharmacie Boulahia Hmida;pharmacy;Pharmacy;BEN AROUS;36.7493435;10.2511294;4.0;;;;+216 71 311 077
+OB-00028;Saidajendoubi;dentist;Rheumatologist;JENDOUBA;36.5007195;8.780446;5.0;;;;+216 50 444 236
+OB-00029;Société FAHDIGITAL;electronics store;Electronics store;NABEUL;36.4551861;10.730021;5.0;;http://www.fahdigital.com/;;+216 21 177 880
+OB-00030;STB . SOCIÉTÉ TUNISIENNE DE BANQUE.;bank;Bank;GABES;33.887564;10.0963604;2.8;;http://www.stb.com.tn/;stb@stb.com.tn;+216 75 270 688
+OB-00031;Clinical Hemodialysis Select Dial;clinic;Dialysis center;MONASTIR;35.7756126;10.809995;5.0;29.0;https://selectdialdialyse.com/;selectdial@gmail.com;+216 98 405 421
+OB-00032;Pharmacie ALLANI SOFIEN;pharmacy;Pharmacy;BEJA;36.7277958;9.1839268;5.0;;;;+216 78 442 600
+OB-00033;Agence isuzu chevrolet STMG Gabès;car dealer;Car dealer;GABES;33.8982107;10.0718853;5.0;;;;+216 75 350 500
+OB-00034;Cabinet Dr Kaabar Néjib  Chirurgien Pédiatrique;dentist;Medical office;NABEUL;36.4462508;10.716098;5.0;;;;+216 72 314 462
+OB-00035;Chaabane coiffure;beauty salon;Hair salon;KEF;36.1697518;8.7061024;5.0;;;;+216 22 196 245
+OB-00036;Middle School Pilot Private Sousse Leaders School;school;Senior high school;SOUSSE;35.8441172;10.6100719;;;;;+216 50 149 542
+OB-00037;CABINET ADEL SELLAMI;accounting firm;Certified public accountant;SFAX;34.7300605;10.75114;5.0;;;;+216 74 297 847
+OB-00038;SACEM Industries;manufacturer;Electrical equipment supplier;TUNIS;36.8404078;10.2441305;4.9;;https://www.sacemindustries.com/;;+216 71 966 986
+OB-00039;Le Foulard الحجاب;clothing store;Boutique;MAHDIA;35.5098496;11.0513502;3.5;2.0;;;+216 58 199 348
+OB-00040;SEQ QUINCAILLERIE;wholesaler;Hardware store;MANOUBA;36.808581;10.0770352;5.0;;;;+216 29 595 804
+OB-00041;Pharmacie zaineb boukhris zouari;pharmacy;Pharmacy;SFAX;34.7995051;10.7577013;5.0;;;;+216 74 251 914
+OB-00042;Boutique Gammoudi Sport;clothing store;Sportswear store;MEDENINE;33.3429221;10.4948708;5.0;;;;+216 97 162 656
+OB-00043;AUDIO MAKER Broadcast Studio;IT company;Radio broadcaster;BEN AROUS;36.7420815;10.243854;4.6;;https://audiomakerbroadcast.studio/;;+216 58 065 697
+OB-00044;My Gym Tunisia;gym;General education school;TUNIS;36.8509394;10.1392992;;;;;+216 98 474 843
+OB-00045;Aladino Hotel;hotel;;BEJA;36.7271349;9.1891887;2.3;;;;+216 78 455 077
+OB-00046;Lawyer Zied Gannar Office;law firm;Law firm;TUNIS;36.8361342;10.1660485;5.0;;https://www.maitreziedgannar.com/;;+216 50 283 504
+OB-00047;Cabinet dentaire dr Amani Ben Mnaouar Bougassas;dentist;Dental clinic;JENDOUBA;36.500018;8.7809801;5.0;;;;+216 78 604 749
+OB-00048;Microsoft Dynamics Nav Tunisie  Business Management;IT company;Business management consultant;TUNIS;36.790677;10.1828858;;;http://www.businessmanagement.tn/contact/;;+216 36 137 137
+OB-00049;Isadora Beauty 2;beauty salon;Beauty salon;NABEUL;36.4540401;10.736661;4.9;;https://isadora.tn/;;+216 29 014 241
+OB-00050;Med tour bizerte;IT company;Travel agency;BIZERTE;37.2853446;9.8718687;5.0;;;;+216 72 420 572
+OB-00051;Centre Nour Echams;doctor;Physical therapy clinic;MANOUBA;36.8215625;10.0775625;5.0;;https://www.paradoctor.tn/centrenourechamsmanouba/;;+216 98 625 205
+OB-00052;pâtisserie bonڤو_by Amira;bakery;Pastry shop;TOZEUR;33.9196419;8.1146634;;;;;+216 46 900 888
+OB-00053;Pâtisserie Adouani  مرطبات العدواني;bakery;Pastry shop;GABES;33.8643693;10.1020071;5.0;;;;+216 28 566 033
+OB-00054;Royal Décor;furniture store;Home goods store;SOUSSE;35.8568348;10.6004845;5.0;;;;+216 73 365 657
+OB-00055;Cabinet maître Barhoumi Sonia;consulting firm;Law firm;GAFSA;35.231624;9.1277615;;;;;+216 77 468 400
+OB-00056;Houloul Consulting et Accompagnement;consulting firm;Consultant;SOUSSE;35.8376941;10.5961213;;;;;+216 20 252 532
+OB-00057;Kais riahi;usine;Textile mill;NABEUL;36.4512893;10.7356634;;;;;+216 21 255 709
+OB-00058;Dream Garden;school;Family day care service;BEJA;36.7399792;9.1868659;4.0;;;;+216 95 600 137
+OB-00059;SMCG Construction Modulaire;construction company;Steel framework contractor;SOUSSE;35.812751;10.6054863;5.0;;https://www.smcg.tn/;;+216 20 286 823
+OB-00060;Multi Meubles;hardware store;Furniture store;GABES;33.8685763;10.0986608;3.9;;;;+216 54 202 021
+OB-00061;cabinet docteur Balti Mariem;doctor;Doctor;NABEUL;36.4533861;10.7333172;5.0;;;;+216 27 861 806
+OB-00062;BC2M Firm;consulting firm;Corporate office;SFAX;34.741994;10.7553482;5.0;;;;+216 24 717 155 ext. 22187587
+OB-00063;Bna assurances b ch lotfi;insurance company;Insurance agency;BEN AROUS;36.7673778;10.272093;4.5;;;;+216 71 446 212
+OB-00064;InfoLib;software company;Computer consultant;SOUSSE;35.8299495;10.6400095;4.0;;http://www.infolib.tn/;;+216 70 253 023
+OB-00065;NÜRŞENE MK;beauty salon;Nail salon;BIZERTE;37.2876843;9.8632285;;;;;+216 54 238 313
+OB-00066;Kaak warka zaghouanais;bakery;Patisserie;ZAGHOUAN;36.4092245;10.1423348;;;;;+216 29 439 171
+OB-00067;Cabinet Dr abdelhedi chahrazed;dentist;Dentist;SFAX;34.7687153;10.7217562;5.0;;;;+216 26 248 048
+OB-00068;Super Sonic Tech;print shop;Computer store;ARIANA;36.8870702;10.165486;4.6;;;;+216 93 754 657
+OB-00069;Monoprix La Marsa Plage;supermarket;Supermarket;TUNIS;36.8840984;10.3296264;3.5;;http://www.monoprix.tn/;;+216 80 103 456
+OB-00070;Ongles glamour;beauty salon;Beauty salon;MANOUBA;36.8014252;10.1032898;4.0;;;;+216 26 522 299
+OB-00071;Green Corner;restaurant;Restaurant;GABES;33.8874622;10.1047167;3.5;;;;+216 23 756 600
+OB-00072;Salon de thé 816;restaurant;Bar & grill;MEDENINE;33.3501919;10.5203777;3.7;;;;+216 28 665 893
+OB-00073;La coquette capitale;real estate agency;Apartment rental agency;BEN AROUS;36.7440991;10.2505589;4.7;;;;+216 20 208 668
+OB-00074;BH Bank SUCCURSALE HABIB BOURGUIBA;bank;Bank;TUNIS;36.800009;10.181432;2.3;;http://bhbank.tn/;;+216 71 127 230
+OB-00075;MAHER SAT kairouan;electronics store;Audio visual equipment repair service;KAIROUAN;35.6679109;10.0991843;;;;;+216 99 374 966
+OB-00076;Garderie After School Kairouan;school;Kindergarten;KAIROUAN;35.6496077;10.089498;5.0;;;;+216 93 254 781
+OB-00077;Service Baccouche Auto;auto repair;Mechanic;ARIANA;36.8667166;10.2096328;4.9;;;;+216 20 501 006
+OB-00078;HAZEL collection;clothing store;Clothing store;MEDENINE;33.3521697;10.4940647;5.0;;https://www.facebook.com/share/1UKktffaGe/?mibextid=wwXIfr;;+216 56 181 697
+OB-00079;PIXEL;company;Advertising agency;NABEUL;36.4391365;10.7032861;4.7;;https://www.pixel.tn/;;+216 72 327 016
+OB-00080;Hdr;usine;Trailer manufacturer;SFAX;34.7676863;10.7737442;5.0;;http://www.hdr.com.tn/;;+216 27 969 660
+OB-00081;PRINTSECURE;print shop;Outlet store;BEN AROUS;36.7176771;10.1728498;3.4;;http://www.printsecure.com.tn/;;+216 79 408 387
+OB-00082;Nails houda;beauty salon;Nail salon;KAIROUAN;35.6811027;10.0796747;;;;;+216 92 858 246
+OB-00083;Oxygène gym;gym;Gym;TATAOUINE;32.9609636;10.459602;4.7;;;;+216 98 143 028
+OB-00084;MF électricité auto;auto repair;Auto repair shop;ARIANA;36.8817274;10.2062841;5.0;;https://www.facebook.com/profile.php?id=61568407202313&mibextid=ZbWKwL;;+216 57 036 116
+OB-00085;Société marbrerie Chelbi;usine;Marble supplier;NABEUL;36.4651335;10.7611575;5.0;;;;+216 98 262 407
+OB-00086;بيتي للأثاث;furniture store;Furniture store;KASSERINE;35.1751795;8.8555148;;;;;+216 93 691 395
+OB-00087;ASEL MOBILE : Franchise Tataouine;company;Mobile network operator;TATAOUINE;32.9304301;10.4478981;;;http://www.instagram.com/multitech.tn;;+216 47 000 200
+OB-00088;Plastic sfax;company;Corporate office;SFAX;34.7104744;10.7285499;3.3;;https://www.plasticsfax.com/;;+216 74 453 590
+OB-00089;autoecoleplus.tn;driving school;Information services;ARIANA;36.8942777;10.1860155;5.0;;http://www.autoecoleplus.tn/;;+216 56 923 666
+OB-00090;Slim Accessoires;hardware store;Hardware store;ARIANA;36.8671648;10.2063621;5.0;;;;+216 98 631 978
+OB-00091;R2K Metal;grossiste;Produce wholesaler;SOUSSE;35.801014;10.6569312;3.3;;;;+216 73 322 824
+OB-00092;Center Drama Mednine مركز الفنون الدرامية والركحية بمدنين;school;Drama school;MEDENINE;33.3438341;10.5030382;2.5;;http://cadmedenine.com/;;+216 75 632 025
+OB-00093;Central Auto Ahmed bel haj;auto repair;Mechanic;BEJA;36.7284719;9.1869332;;;;;+216 21 317 085
+OB-00094;Traveltodo Montplaisir Agency;travel agency;Travel agency;MANOUBA;36.821258;10.193207;4.3;;http://www.traveltodo.com/;;+216 70 103 190
+OB-00095;ASSURANCE;company;Insurance agency;SIDI BOUZID;35.0375335;9.4847745;5.0;;https://zitounatakaful.com/fr;contact@zitounatakaful.com;+216 28 995 978
+OB-00096;TUNISIE TELECOM;entreprise;Telecommunications contractor;GABES;33.8842856;10.0930549;2.4;;http://www.tunisietelecom.tn/;;+216 75 222 155
+OB-00097;Engineering & machining Precision;construction company;Construction company;ARIANA;36.8876614;10.2159494;4.3;;http://www.emp.tn/index.php/fr/;;+216 20 128 095
+OB-00098;ABT TUNISIE;société;Logistics service;TUNIS;36.796274;10.1821801;5.0;;;;+216 22 130 571
+OB-00099;CALOTEX Sarl;manufacturer;Clothes and fabric manufacturer;NABEUL;36.4629214;10.7221322;;;http://www.calotex.com/;;+216 72 231 333
+OB-00100;Electro KAMMOUN;electronics store;Appliance store;SFAX;34.7385844;10.7558851;5.0;;;;+216 24 971 121
+OB-00101;piccolo teatro di bizerta;manufacturer;Theater production;BIZERTE;37.2907103;9.8678976;5.0;;https://piccoloteatro.tn/;;+216 24 915 817
+OB-00102;Ben Ammar Store;clothing store;Women's clothing store;TATAOUINE;32.9283084;10.4474635;5.0;;;;+216 25 808 633
+OB-00103;IPAT Bizerte Institut Pratique d'Animation et de Tourisme;school;School center;BIZERTE;37.2690459;9.8663492;;;https://www.facebook.com/IPATtunisie?fb_dtsg_ag=AdyDzGPK4bspXPdWanPyLFMshAc1iDwKNoWk44MXZ1n6g%3AAdw6UZk7uC6yHskW9xW_ZeBCQ0LPEmXtJMXffjbhvjbg;;+216 98 812 248
+OB-00104;Centre d'imagerie médicale Docteur Skander ZAOUALI مركز التّصوير الطّبّي الدكتور إسكندر زوّالي;doctor;Xray lab;BEJA;36.722301;9.1894728;5.0;;;;+216 53 659 659
+OB-00105;Driving School Belhaj Ali;driving school;Driving school;SFAX;34.7337786;10.7569857;;;;;+216 98 416 327
+OB-00106;Booze'n'co Mahdia;bakery;Patisserie;MAHDIA;35.5063195;11.0595765;5.0;1.0;;;+216 52 266 099
+OB-00107;ولد محة، Weld Moha;restaurant;Tunisian restaurant;MANOUBA;36.803281;10.1134287;5.0;;;;+216 25 355 455
+OB-00108;Agence immobilière Dahmen;real estate agency;Real estate agency;SOUSSE;35.8659957;10.6088581;4.4;;http://www.dahmenimmobilier.tn/;;+216 98 480 165
+OB-00109;SilverFil Sfax;grossiste;Notions store;SFAX;34.7336624;10.7567274;;;https://frfr.facebook.com/Silver.Fil.Tunisia/;;+216 51 500 039
+OB-00110;Cloud Futur Solutions;marketing agency;Software company;NABEUL;36.4573164;10.7146932;;;https://www.cloudfutur.com/;;+216 21 686 575
+OB-00111;socofa;import export;Import export company;TUNIS;36.8126993;10.1768845;4.3;;;;+216 71 894 894
+OB-00112;Game Zone;electronics store;Video game store;ARIANA;36.8583247;10.1919989;4.6;;http://www.gameszone.tn/;;+216 54 373 657
+OB-00113;7 rounds boxing;gym;Boxing club;ARIANA;36.8583067;10.1500757;4.5;;;;+216 99 175 999
+OB-00114;cabinet maître seddik jlassi avocat  مكتب الأستاذ صديق الجلاصي المحامي;law firm;Lawyer;SOUSSE;35.8299922;10.6327975;4.7;;;;+216 98 616 216
+OB-00115;TUNISIE TRANSFORMATEURS;manufacturer;Corporate office;TUNIS;36.8431396;10.0483235;5.0;;https://tunisietransformateurs.com/;;+216 71 629 664
+OB-00116;Eliva travel;travel agency;Travel agency;ARIANA;36.846542;10.1667904;4.7;;;;+216 50 724 222
+OB-00117;Clinique de santé reproductive (Planning);clinic;Reproductive health clinic;ZAGHOUAN;36.3969894;10.1539572;;;;;+216 72 675 164
+OB-00118;Photo Digital Express el Menzah 9;print shop;Photo lab;ARIANA;36.8463654;10.159367;2.4;;;;+216 71 881 495
+OB-00119;SAFEM;manufacturer;Metal fabricator;SFAX;34.7233006;10.7360195;4.0;;http://www.safem.tn/;contact@safem.tn;+216 74 460 700
+OB-00120;Coiffeur Demni;beauty salon;Hair salon;BIZERTE;37.2712477;9.8703119;5.0;;;;+216 52 738 598
+OB-00121;Malibu Space Restaurant;restaurant;Restaurant;MONASTIR;35.7803099;10.6945461;3.8;22.0;;;+216 53 443 944
+OB-00122;المخبزة التقليدية;bakery;Bakery;MONASTIR;35.7719821;10.8278251;5.0;2.0;;;+216 52 463 124
+OB-00123;Digilearn Training;driving school;Adult education school;SOUSSE;35.84057;10.598488;5.0;;;;+216 22 376 988
+OB-00124;Boucherie Bejaoui;factory;Butcher shop;MANOUBA;36.8227545;10.1188897;4.9;;;;+216 54 111 000
+OB-00125;arum voyages;travel agency;Tour agency;BIZERTE;37.2710075;9.8629302;;;;;+216 36 392 590
+OB-00126;Bizerte Döviz;bank;Currency exchange service;BIZERTE;37.2703489;9.871043;5.0;;;;+216 23 225 215
+OB-00127;Avicenne Mourouj Parapharmacie;pharmacy;Parapharmacy;BEN AROUS;36.7386228;10.2087503;4.5;;;;+216 96 007 449
+OB-00128;bureau magic;furniture store;Office furniture store;ARIANA;36.8461189;10.1664122;4.0;;https://bureaumagique.com/fr/;;+216 52 909 122
+OB-00129;Cabinet d'ophtalmologie Dr khedhri Aymen;doctor;Doctor;BEJA;36.7227793;9.1880267;3.0;;;;+216 31 522 333
+OB-00130;électricien batimon mohamed;electrician;Electrician;BEN AROUS;36.8093068;10.086275;5.0;;;;+216 51 262 693
+OB-00131;VIP WOLF GYM;gym;Gym;SFAX;34.8013799;10.7352291;4.9;;;;+216 92 437 177
+OB-00132;Protection Plus;wholesaler;Wholesaler;GAFSA;34.4233041;8.7943683;5.0;;;;+216 55 316 935
+OB-00133;CHICHA STORE TUNISIA;wholesaler;Produce wholesaler;TUNIS;36.7394677;10.2052277;5.0;;https://m.facebook.com/chichastoretunisia/posts/;;+216 50 603 569
+OB-00134;Maison Du Boulanger;bakery;Patisserie;MONASTIR;35.7728732;10.8272797;4.2;21.0;;;+216 98 262 882
+OB-00135;Cabinet d'ophtalmologie Dr Hamdi Ben Ammar  Beja;doctor;Doctor;BEJA;36.7243368;9.1857968;5.0;;;;+216 98 181 055
+OB-00136;G.D.F Matériel d’Équipement;manufacturer;Industrial equipment supplier;BEN AROUS;36.7694027;10.2079771;4.3;;http://gdftunisie.com/;;+216 71 393 599
+OB-00137;Dr Rezki Maraoui;doctor;Obstetriciangynecologist;SFAX;34.737874;10.7540481;4.7;45.0;;;+216 74 415 426
+OB-00138;Cabinet Kouki d'Audit Comptable;accounting firm;Bookkeeping service;ARIANA;36.8582989;10.1618548;5.0;;;;+216 22 644 594
+OB-00139;Pinky Beauty By Ons;beauty salon;Nail salon;TUNIS;36.8572572;10.1967249;4.8;;;;+216 29 490 310
+OB-00140;Mecanique auto;auto repair;Mechanic;TUNIS;36.7829005;10.114419;;;;;+216 52 909 043
+OB-00141;Dr Sofienne Jbenyani;doctor;General practitioner;KAIROUAN;35.6715395;10.0988228;5.0;;;;+216 77 238 738
+OB-00142;Electricien Houssem;electrician;Electrician;TUNIS;36.8067694;10.093918;4.8;;;;+216 27 252 462
+OB-00143;Magasin Maarek;hardware store;Hardware store;TUNIS;36.7940754;10.1852371;3.7;;;;+216 22 856 329
+OB-00144;IOTA Tunisie;consulting firm;Engineering consultant;ZAGHOUAN;36.835427;10.24122;4.5;;http://www.iotagroup.com/;;+216 71 656 016
+OB-00145;Ste La Batterie;manufacturer;Manufacturer;BEN AROUS;36.7188358;10.1792595;5.0;;;;+216 71 409 902
+OB-00146;ELECTRO MÉCANIQUE;company;Manufacturer;MEDENINE;33.342457;10.4874015;;;;;+216 28 433 236
+OB-00147;La Fiduciaire du capbon;accounting firm;Certified public accountant;NABEUL;36.4520639;10.735025;;;;;+216 20 606 137
+OB-00148;paramedical avicenne médical service;pharmacy;Pharmacy;KAIROUAN;35.6829967;10.0977753;4.0;;;;+216 28 886 099
+OB-00149;Ajej Immobilier;real estate agency;Real estate developer;SOUSSE;35.831419;10.6397366;5.0;;https://ajejimmobilier.com/;;+216 27 812 925
+OB-00150;Ahmed chop;bakery;Bakery;TATAOUINE;32.9310212;10.4491553;;;;;+216 23 536 840
+OB-00151;Gofynails;beauty salon;Beauty salon;ZAGHOUAN;36.8775499;10.3266193;4.8;;https://www.fresha.com/booknow/gofynailsbwbbnil2/services?lid=443377&pId=413741;;+216 28 284 469
+OB-00152;Top Bikes;auto repair;Scooter repair shop;NABEUL;36.4502225;10.7350231;5.0;;https://www.facebook.com/share/1DPP6JR1ir/?mibextid=wwXIfr;;+216 28 673 771
+OB-00153;arij fruit;wholesaler;Produce wholesaler;ARIANA;36.8592134;10.19931;;;;;+216 97 455 556
+OB-00154;HBK international  Commerce International;import export;Import export company;TUNIS;36.847075;10.1516912;;;http://www.hbkinternational.tn/;;+216 93 409 802
+OB-00155;AdeA  École d'Allemand;school;Language school;SOUSSE;35.8303059;10.6363943;4.7;;https://adea.tn/;;+216 27 760 388
+OB-00156;Carmeuse Tunisie;company;Industrial chemicals wholesaler;GABES;33.8411394;9.8822442;;;https://www.carmeuseoverseas.com/;;+216 21 216 000
+OB-00157;Boulangerie et Pâtisserie Enouamer;restaurant;Bakery;SIDI BOUZID;35.0288878;9.4939112;4.6;;;;+216 95 786 049
+OB-00158;AVELÃ;bakery;Pastry shop;MAHDIA;35.505119;11.0643056;5.0;4.0;;;+216 97 573 414
+OB-00159;BI Barber Shop;beauty salon;Hair salon;SFAX;34.745775;10.7619815;5.0;;https://www.instagram.com/bi_barbershop?igsh=ZTZ1dmxqNTJndmZ5;;+216 27 240 107
+OB-00160;ksiksi technologie industrielle;construction company;Metal construction company;MEDENINE;33.3531558;10.5357792;;;;;+216 56 433 107
+OB-00161;Cabinet Dr Fatma Frioui;dentist;Dental clinic;KAIROUAN;35.6786875;10.0990625;5.0;;;;+216 94 156 803
+OB-00162;Imprimerie laouini lotfi;print shop;Digital printer;BIZERTE;37.2712332;9.8758937;;;;;+216 98 985 634
+OB-00163;Pharmacie Mustapha MRAD;pharmacy;Pharmacy;ARIANA;36.8619298;10.1868475;3.9;;;;+216 93 452 403
+OB-00164;Croissanterie Walid;bakery;Pastry shop;SFAX;34.74232;10.7542391;3.7;;;;+216 44 356 583
+OB-00165;MAE assurance;insurance company;Insurance agency;BEN AROUS;36.7567402;10.2207947;;;;;+216 93 699 649
+OB-00166;Oxygène Technologies;entreprise;Website designer;SFAX;34.7741848;10.7610402;5.0;;https://oxygenetech.com/;contact@oxygenetech.com;+216 24 296 397
+OB-00167;Dar Ghezel دار غزال;bakery;Patisserie;ZAGHOUAN;36.3968466;10.1442446;4.7;;;;+216 54 330 490
+OB-00168;Auto Ecole M&M;driving school;Driving school;BEN AROUS;36.7695838;10.2333948;5.0;;https://www.facebook.com/profile.php?id=100070977600395&locale=fr_FR;;+216 25 376 376
+OB-00169;Transfert Aéroport Tunisie;travel agency;Transportation service;MANOUBA;36.8468568;10.2160445;5.0;;https://www.transfertaeroporttunisie.com/;;+216 24 555 050
+OB-00170;Friperie de chic;clothing store;Clothing store;BEJA;36.7305713;9.1766154;5.0;;;;+216 55 660 479
+OB-00171;LEVEL 1;company;Coworking space;TUNIS;36.8310493;10.2255591;3.7;;https://www.facebook.com/Level1Hub/;;+216 99 487 698
+OB-00172;Driving School Fairuz;driving school;Driving school;SOUSSE;35.8061382;10.6104598;4.6;;;;+216 95 013 333
+OB-00173;SOTUFAB PLAST;usine;;MONASTIR;35.6818262;10.8129264;4.3;13.0;https://sotufabplast.tn/;info@sotufabplast.tn;+216 36 459 100
+OB-00174;Dr. Ikram Radhouani;doctor;General practitioner;GAFSA;34.4324774;8.7811185;;;;;+216 28 427 291
+OB-00175;Cabinet.Dr salhi.gynécologue;doctor;Obstetriciangynecologist;SIDI BOUZID;35.032107;9.4747733;4.0;1.0;;;+216 76 623 100
+OB-00176;Pharmacie manai aymen;pharmacy;Pharmacy;SILIANA;36.0868348;9.3702561;4.0;;;;+216 78 871 622
+OB-00177;FEEL BODY;gym;Gym;BIZERTE;37.2767579;9.8641609;5.0;;http://www.feelbody.tn/;;+216 23 888 777
+OB-00178;Notaire Maitre Nawel Teber _الأستاذة نوال التبر عدل إشهاد;law firm;Notary public;ARIANA;36.8556651;10.1595362;5.0;;;;+216 98 597 083
+OB-00179;Travel & Travel Sousse;travel agency;Tour agency;SOUSSE;35.830587;10.6385117;3.7;;http://www.onlinetravel.pro/;;+216 73 202 210
+OB-00180;المدرسة الخاصة براعم زهرة المدائن;school;Educational institution;BEN AROUS;36.740833;10.2476478;5.0;;;;+216 22 400 044
+OB-00181;Nahda HairStyle;beauty salon;Hairdresser;KEF;36.176074;8.7088696;5.0;;;;+216 29 357 410
+OB-00182;مدرسة تكوين السّياقة يوسف السّوسي;driving school;Driving school;ARIANA;36.8590471;10.192325;;;;;+216 98 938 579
+OB-00183;Cosma Beauty Store;beauty salon;Cosmetics store;TOZEUR;33.9206343;8.1294091;4.9;;;;+216 20 509 919
+OB-00184;Bayrem auto;auto repair;Auto repair shop;SOUSSE;35.8354338;10.6138186;5.0;;;;+216 53 899 209
+OB-00185;sanabel advanced;entreprise;Food products supplier;SOUSSE;35.7970419;10.6256948;5.0;;;;+216 39 167 137
+OB-00186;Dar Evelyne;hotel;;MAHDIA;35.5053024;11.0741104;4.5;79.0;https://www.moroccobuzz.com/;contact@moroccobuzz.com;+216 99 777 126
+OB-00187;Café Carthage;cafe;Cafe;SIDI BOUZID;35.041288;9.4962897;;;;;+216 20 995 969
+OB-00188;Gare Routière de monastir;company;Bus company;MONASTIR;35.7732706;10.825621;3.5;28.0;;;+216 96 910 372
+OB-00189;Mr.le Gourmand;bakery;Pastry shop;KASSERINE;35.1713785;8.8415357;5.0;;;;+216 53 036 077
+OB-00190;Restaurant chich taouk;restaurant;Fast food restaurant;SFAX;34.7660898;10.7445431;3.7;;;;+216 29 889 502
+OB-00191;Pharmacie De Nuit Mahdia;pharmacy;Pharmacy;MAHDIA;35.5254565;11.033073;4.8;25.0;;;+216 73 682 206
+OB-00192;Horizon Study Abroad;consulting firm;Educational consultant;SOUSSE;35.8480394;10.6181739;2.0;;http://www.horizonstudyabroad.tn/;;+216 53 535 372
+OB-00193;Publinet Internet point;electronics store;Electronics store;NABEUL;36.4287935;10.6771615;4.0;;https://www.facebook.com/share/17nr2fTHhn/?mibextid=wwXIfr;;+216 72 323 008
+OB-00194;Arcobaleno beja Quincaillerie;hardware store;Hardware store;BEJA;36.7324607;9.1835453;5.0;;;;+216 22 650 461
+OB-00195;Comptoir Bousselmi d'Équipement;hardware store;Hardware store;TUNIS;36.8505868;10.1284606;4.7;;;;+216 26 106 502
+OB-00196;CTR café;restaurant;Coffee shop;MANOUBA;36.7858179;10.0806841;4.1;;;;+216 92 809 304
+OB-00197;Magazin mohamed bouzanna;supermarket;Supermarket;GAFSA;34.4343038;8.7853493;5.0;;;;+216 24 322 999
+OB-00198;Électricité de l'avenir;electrician;Electrical supply store;TUNIS;36.7920619;10.1853393;5.0;;http://www.elecavenir.tn/;;+216 71 354 405
+OB-00199;Conserverie Mariem;restaurant;Restaurant;BEN AROUS;36.7439714;10.2556787;4.8;;;;+216 51 512 867
+OB-00200;Assurances Maghrebia Abida Mohamed Agency;insurance company;Insurance agency;SFAX;34.7356043;10.7552615;4.2;;https://www.maghrebia.com.tn/;;+216 74 405 815
+OB-00201;Dr Wafa Lassoued;doctor;Psychiatrist;MANOUBA;36.8032892;10.0972219;4.5;53.0;https://www.annuairepublicitaire.com/psychiatredrwafalassoued/;;+216 98 272 465
+OB-00202;Fight club medina;gym;Gym;BEN AROUS;36.7451137;10.2481285;4.5;;;;+216 90 246 232
+OB-00203;Hmz Marketing;marketing agency;Marketing agency;BEN AROUS;36.7435003;10.2319757;;;;;+216 94 126 801
+OB-00204;Dr Mersni Aïcha;doctor;Medical office;JENDOUBA;36.4990168;8.7814296;5.0;;;;+216 78 602 560
+OB-00205;OxyGym;gym;Gym;SFAX;34.7426672;10.748906;4.6;;https://www.facebook.com/OXYGYM111187501065849/;;+216 96 296 717
+OB-00206;la casa de change;bank;Currency exchange service;ARIANA;36.8558959;10.1569057;3.7;;;;+216 52 526 782
+OB-00207;فتحي الحامدي خبير في قيس الأراضي;construction company;Surveyor;KAIROUAN;35.6677916;10.0986108;2.0;;;;+216 96 037 302
+OB-00208;Becha Travel Sousse;travel agency;Tour agency;SOUSSE;35.8428792;10.6257976;5.0;;http://www.bechatravel.com/;;+216 24 170 170
+OB-00209;Auto Audio;auto repair;Auto repair shop;SFAX;34.7338117;10.754863;5.0;;;;+216 58 625 986
+OB-00210;centre d'imagerie Médical Zitouna;doctor;Medical group;SIDI BOUZID;35.0354234;9.483967;5.0;;;;+216 97 664 056
+OB-00211;Pharmacie MILI TAHAR;pharmacy;Pharmacy;MEDENINE;33.3454361;10.4894881;5.0;;;;+216 52 641 832
+OB-00212;Cabinet dentaire _ Dr. Fouad Brigui;dentist;Endodontist;ARIANA;36.8524012;10.1900423;4.9;;;;+216 23 088 282
+OB-00213;Parapharmacie 1001para.tn bardo centre;pharmacy;Parapharmacy;MANOUBA;36.8101244;10.1371484;4.2;;http://1001para.tn/;;+216 54 146 036
+OB-00214;Driving School Wassim;driving school;Drivers license training school;SOUSSE;35.8488196;10.6093895;5.0;;;;+216 53 230 938
+OB-00215;Jawhartex;manufacturer;Sewing company;MAHDIA;35.469756;10.937462;;;;;+216 73 604 499
+OB-00216;School Pilot Private Avicenne;school;General education school;SIDI BOUZID;35.0320168;9.4596807;;;;;+216 93 350 031
+OB-00217;Dentiste Yassine Bouteraa;dentist;Dentist;TUNIS;36.8387356;10.2416692;5.0;;https://knowme.tn/profile/external/yassinebouterra;;+216 97 933 714
+OB-00218;IZI ZITOUNA PAYMENT Beja Centre Ville;bank;Financial institution;BEJA;36.723763;9.1868434;;;;;+216 94 594 680
+OB-00219;فوزي بوزيدي;supermarket;Grocery store;MEDENINE;33.3399221;10.4958678;1.0;;;;+216 75 640 901
+OB-00220;IMEN BEAUTY LOUNGE;beauty salon;Hairdresser;ARIANA;36.8617149;10.1693937;4.5;;;;+216 29 281 586
+OB-00221;TUNISIE EDITIQUE;IT company;Mailing service;BEN AROUS;36.7725786;10.213332;;;http://www.tunisieeditique.com/;;+216 71 297 211
+OB-00222;COMAR Agence BOURICHA;insurance company;Insurance agency;ARIANA;36.8579521;10.191611;;;http://www.comar.tn/;contact@comar.tn;+216 99 319 731
+OB-00223;MBA Water Factory;manufacturer;Mineral water company;KEBILI;34.7821919;8.7075204;;;;;+216 28 452 983
+OB-00224;Fkayren Factory;factory;Toy manufacturer;TUNIS;36.7258787;10.2142158;;;https://fkayrenfactory.tn/;;+216 54 382 657
+OB-00225;عيادة الدكتور حامد الهذلي;doctor;Doctor;JENDOUBA;36.5000075;8.7774432;4.5;;;;+216 98 652 499
+OB-00226;ELCTRO HAMZA;electronics store;Electronics store;GABES;33.8851701;10.0891773;4.0;;;;+216 23 421 421
+OB-00227;Perfect Médical;wholesaler;Laboratory equipment supplier;ARIANA;36.8665729;10.1647414;;;;;+216 36 100 232
+OB-00228;Hamzaoui Yassine | Growth Marketing Tunisia | تسويق رقمي;marketing agency;Marketing agency;MAHDIA;36.4277393;10.6865183;4.2;5.0;https://elmarketeur.online/;;+216 55 566 629
+OB-00229;Print .Rue mongi slim .tunis;print shop;Digital printer;TUNIS;36.8002271;10.1761218;;;;;+216 98 355 935
+OB-00230;Boutique bochra frad;clothing store;Clothing store;MAHDIA;35.5098233;11.0513887;5.0;1.0;https://www.facebook.com/bochra.frad/;;+216 55 832 656
+OB-00231;SRVR Denden;factory;Butcher shop;MANOUBA;36.8023598;10.1112579;5.0;;;;+216 58 040 124
+OB-00232;She Manou centre;beauty salon;Hair salon;BEN AROUS;36.7640166;10.245767;5.0;;;;+216 27 221 198
+OB-00233;Currency Sfax;bank;Currency exchange service;SFAX;34.7578319;10.7438292;5.0;;;;+216 53 950 502
+OB-00234;Pharma bien être plus;pharmacy;Pharmacy;MONASTIR;35.7618926;10.8214197;4.2;5.0;;;+216 94 521 522
+OB-00235;Patisserie Zallez;software company;Patisserie;BIZERTE;37.2725118;9.8737666;4.2;;;;+216 24 200 119
+OB-00236;Ste Raies de Commerce;wholesaler;Stores and shopping;SOUSSE;35.8245029;10.634584;4.3;;https://raies.tn/;;+216 73 822 150
+OB-00237;hamdipesage;electronics store;Electronics company;MANOUBA;36.8037667;10.1121119;;;;;+216 97 579 683
+OB-00238;Virand Social Media Agency;marketing agency;Marketing agency;NABEUL;36.4506277;10.7492443;;;;;+216 23 504 390
+OB-00239;Pâtisserie l'Opéra;bakery;Pastry shop;MAHDIA;35.5121558;11.0397511;4.2;5.0;;;+216 24 818 629
+OB-00240;Yasmine Kaak Warka;bakery;Pastry shop;ZAGHOUAN;36.3979594;10.1516708;;;https://www.facebook.com/kaak.warka.52;;+216 98 694 829
+OB-00241;SVP Tunisia;marketing agency;Media company;TUNIS;36.8457685;10.1992698;4.8;;;;+216 71 947 200
+OB-00242;Zohra chiheb;company;Weaving mill;KEF;36.1679464;8.7095415;;;;;+216 25 995 785
+OB-00243;Samsar Sousse;real estate agency;Real estate agency;SOUSSE;35.8128426;10.6092525;;;https://samsarsousse.tn/;;+216 55 709 151
+OB-00244;Pâtisserie Masmoudi Kairouan;bakery;Pastry shop;KAIROUAN;35.6840106;10.0918349;3.5;;http://www.masmoudi.tn/;;+216 77 274 242
+OB-00245;Zayoud Shop;supermarket;Supermarket;BIZERTE;37.274562;9.8764847;3.0;;;;+216 25 926 726
+OB-00246;Palais de la mode;clothing store;Dress store;GABES;33.888077;10.0975221;;;;;+216 25 257 078
+OB-00247;Ramzi Auto Service;auto repair;Auto repair shop;GABES;33.8647818;10.0873053;5.0;;;;+216 24 386 903
+OB-00248;rue ribat, immeuble meliane;accounting firm;Shopping mall;SOUSSE;35.825603;10.608395;4.3;;http://www.tlc.com.tn/;;+216 73 338 510
+OB-00249;Hiba beauty center;beauty salon;Beauty salon;TUNIS;36.8665069;10.3062815;4.8;;;;+216 52 112 222
+OB-00250;Promotion immobilière en Tunisie : Immobilière chaabane;entreprise;Real estate developer;TUNIS;36.8360683;10.1655267;3.7;;;;+216 50 149 846
+OB-00251;BELARIGE;manufacturer;Distribution service;MANOUBA;36.804285;10.101284;5.0;;http://www.belarige.com/;;+216 70 523 199
+OB-00252;Résidence El Amen;hotel;;TOZEUR;33.9149647;8.1214418;3.4;;http://www.elamentozeur.onlc.fr/;;+216 76 473 322
+OB-00253;Fabio Jendouba;clothing store;Store;JENDOUBA;36.4986966;8.7780655;1.0;;;;+216 28 211 230
+OB-00254;Agence immobilière La Casa;company;Real estate agency;NABEUL;36.4522904;10.741995;4.3;;;;+216 24 318 300
+OB-00255;Wire com;hardware store;Hardware store;TUNIS;36.7981253;10.1306265;;;;;+216 97 802 466
+OB-00256;Optygros;company;Glassware wholesaler;GAFSA;34.4305493;8.7728312;;;https://www.optylab.com/;;+216 76 200 417
+OB-00257;Pâtisserie Masmoudi Khzema;bakery;Patisserie;SOUSSE;35.8492263;10.6087083;4.1;;http://www.masmoudi.tn/;;+216 73 241 266
+OB-00258;California Gym Lac 1;gym;Gym;TUNIS;36.8339745;10.2404933;3.5;;;;+216 36 362 027
+OB-00259;Restaurant el Bahi;restaurant;Family restaurant;NABEUL;36.4373011;10.6914329;4.1;;;;+216 97 438 077
+OB-00260;Bureau D'architecture Bouazizi sabri;company;Architecture firm;SIDI BOUZID;35.0382274;9.4880818;5.0;;https://www.facebook.com/bsb.architecture/;;+216 29 972 233
+OB-00261;Zinoubi issam;hardware store;Hardware store;SIDI BOUZID;35.0399727;9.4853712;;;;;+216 58 600 171
+OB-00262;Yalla Digital Tunisia;marketing agency;Advertising agency;NABEUL;36.4533684;10.7527631;4.5;;;;+216 58 668 838
+OB-00263;Lavage Auto Ben Hammania;auto repair;Car wash;NABEUL;36.450962;10.720126;3.7;;;;+216 53 496 039
+OB-00264;N.Stampe;print shop;Print shop;BEN AROUS;36.7383162;10.3008787;4.7;;http://www.nstampe.tn/;;+216 54 464 523
+OB-00265;Dr Hechmi Mounir , Dentiste;dentist;Dental clinic;BEN AROUS;36.7592882;10.2239645;5.0;;;;+216 71 381 768
+OB-00266;Essaraya Pâtisserie/Boulangerie;pharmacy;Patisserie;ARIANA;36.8565251;10.1497564;3.7;;https://www.instagram.com/essarayapatisserie.tn/;;+216 99 630 600
+OB-00267;Higher Institute of Accounting and Business Administration;accounting firm;University;BEN AROUS;36.8149702;10.0609305;4.4;;http://www.iscae.rnu.tn/;;+216 71 600 705
+OB-00268;Beauty And Sense  Monastir;wholesaler;Cosmetics wholesaler;MONASTIR;35.7673618;10.8288978;5.0;1.0;;;+216 53 736 207
+OB-00269;Nail By Wafa;beauty salon;Beauty salon;TUNIS;36.8473866;10.1807619;4.9;;;;+216 27 044 075
+OB-00270;Driving School Nizar Zghal;driving school;Drivers license training school;SFAX;34.7356072;10.7552909;4.8;;;;+216 20 239 023
+OB-00271;AGENCE MAE;insurance company;Insurance agency;NABEUL;36.4479036;10.7205498;5.0;;http://www.mae.tn/;;+216 72 222 717
+OB-00272;Ons Beauty;beauty salon;Hair salon;MONASTIR;35.7637576;10.8091475;;;;;+216 20 133 066
+OB-00273;Dari Automatique Sidi Bouzid;company;Automation company;SIDI BOUZID;35.0366378;9.5033938;5.0;;;;+216 97 915 673
+OB-00274;Maître Rania Zaghdoudi;law firm;Law firm;TUNIS;36.8451542;10.1535967;;;;;+216 98 626 357
+OB-00275;TriTUX;software company;Software company;TUNIS;36.84555;10.2677949;3.8;;http://www.tritux.com/;;+216 98 700 172
+OB-00276;Bedouin;software company;Restaurant;BIZERTE;37.2752153;9.877675;4.4;;https://www.facebook.com/Cafe.Le.Bedouin/;;+216 53 505 050
+OB-00277;Assurance Mae Agence Oueslati Sonia;insurance company;Insurance company;BEN AROUS;36.7980255;10.1305552;5.0;;;;+216 96 856 208
+OB-00278;Driving School Akrem Kaddour;school;Driving school;JENDOUBA;36.5012558;8.7851464;5.0;;;;+216 50 127 890
+OB-00279;Meuble Métallique Tunisie;furniture store;Furniture maker;BEN AROUS;36.7729325;10.2194558;5.0;;http://meublemetallique.com/;;+216 98 128 780
+OB-00280;El Amana Takaful Agence Mehdi Ben Lamine;insurance company;Insurance agency;MONASTIR;35.7728105;10.8244201;5.0;4.0;;;+216 73 467 142
+OB-00281;Dr Mohamed Fedi Mohamed;dentist;Cardiologist;GABES;33.8834806;10.1070311;5.0;;;;+216 75 220 842
+OB-00282;Marbrerie el Mahdi Jelliti;manufacturer;Marble supplier;KAIROUAN;35.6682887;10.0886609;;;;;+216 20 236 055
+OB-00283;Lapaletteprint;print shop;Digital printer;MANOUBA;36.8034853;10.115138;5.0;;;;+216 22 983 700
+OB-00284;Furnitures 5 StarsMnihla;furniture store;Furniture store;MANOUBA;36.8817771;10.1152164;3.3;;;;+216 28 888 380
+OB-00285;Semo Distribution;hardware store;Hardware store;SFAX;34.823581;10.7989666;5.0;;;;+216 74 831 411
+OB-00286;"Abattoir avicole de beja ""SAB""";company;Slaughterhouse;BEJA;36.732341;9.1993159;3.0;;;;+216 29 675 137
+OB-00287;GAT Assurances  Agence SAYEB SABRI YACINE;insurance company;Corporate office;SOUSSE;35.8529367;10.605489;4.7;;https://www.facebook.com/GATsayebsabriyassine/;;+216 31 124 641
+OB-00288;BFPME Tataouine;bank;Bank;TATAOUINE;32.9462287;10.4543141;5.0;;;;+216 75 857 190
+OB-00289;Princesse MARIAM Ouidad;clothing store;Wedding store;JENDOUBA;36.498712;8.7738021;2.0;;;;+216 95 259 511
+OB-00290;Reparation des échappements;auto repair;Mechanic;MAHDIA;35.4974149;11.060819;;;;;+216 25 923 503
+OB-00291;Dar Mrad Restaurant;restaurant;Restaurant;NABEUL;36.4529841;10.7434259;4.3;;https://www.facebook.com/NABEUL1973/;;+216 20 859 220
+OB-00292;Cercina voyage;travel agency;Travel agency;BEN AROUS;36.7389173;10.2089401;4.5;;;;+216 71 367 222
+OB-00293;Dr Adel Mensia;doctor;General practitioner;ARIANA;36.8857952;10.2187457;5.0;;https://www.med.tn/medecin/generaliste/ariana/dradelmensia222199.html?full=03d08068e3ec4f62d782586e77ddbfc9;;+216 98 349 139
+OB-00294;University Hospital Tahar Sfar;doctor;University hospital;MAHDIA;35.5100753;11.0326427;2.8;;http://www.facebook.com/hopital.mahdia;;+216 73 109 000
+OB-00295;Ecole Pilote des Arts Martiaux Monastir;gym;Martial arts school;MONASTIR;35.7673967;10.8286018;5.0;7.0;http://kmat.tn/;;+216 98 581 042
+OB-00296;Alwassila Pub;marketing agency;Advertising agency;BEN AROUS;36.7563192;10.2462785;4.5;;;;+216 98 216 824
+OB-00297;Dar Masmoudi Hotel;hotel;;TUNIS;36.7942368;10.1775802;3.4;;;;+216 71 322 428
+OB-00298;Cabinet dentaire Cyrine Dallali;dentist;Dentist;BIZERTE;37.2558591;9.8796962;5.0;;;;+216 28 486 458
+OB-00299;Zerda Digital;marketing agency;Marketing agency;TUNIS;36.836525;10.2335072;4.8;;http://zerda.digital/;;+216 28 438 848
+OB-00300;Qu.M.Bessassi.G.B.M.B;hardware store;Hardware store;GABES;33.8585488;10.1205006;5.0;;;;+216 75 211 012
+OB-00301;EcoElecSystems;company;Electronics store;SFAX;34.77206;10.7601538;5.0;;;;+216 74 695 299
+OB-00302;Tunisia Auto Price;car dealer;Used car dealer;TUNIS;36.7302383;10.2509707;4.1;;https://www.facebook.com/tunisie.auto.prix/;;+216 98 560 255
+OB-00303;Cactusfit;gym;Gym;ARIANA;36.9003194;10.1804837;4.0;;;;+216 50 944 874
+OB-00304;TTS INFORMATIQUE;electronics store;Computer store;BEN AROUS;36.7154651;10.208046;4.0;;;;+216 55 335 887
+OB-00305;UNIVERS AUTOMATISME;electronics store;Electronics store;BEN AROUS;36.7571657;10.2194184;;;;;+216 29 743 908
+OB-00306;Dima Voyages Bizerte;travel agency;Travel agency;BIZERTE;37.2938464;9.8659953;;;;;+216 58 764 885
+OB-00307;Cabinet Dr Ghada Souissi Laajili;doctor;Medical office;NABEUL;36.4446593;10.71484;4.4;;https://www.facebook.com/Drghadasouissilaajili/;;+216 52 754 747
+OB-00308;Advenced security solutions;electrician;Electrical installation service;SFAX;34.7320045;10.753694;;;;;+216 74 221 013
+OB-00309;"Revêtement Industriel Euro Tunisien ""RIET""";company;Powder coating service;ZAGHOUAN;36.4153816;10.1450043;5.0;;http://www.riet.com.tn/;;+216 72 682 504
+OB-00310;CENTRA NORD PHARMA;wholesaler;Pharmaceutical products wholesaler;BIZERTE;37.2628552;9.8893337;5.0;;;;+216 72 590 909
+OB-00311;Dr HAJJAJI AWATEF Gynécologue;doctor;Doctor;SIDI BOUZID;35.0327835;9.4678983;5.0;;;;+216 93 717 271
+OB-00312;Promofood Tunisie;manufacturer;Food products supplier;TUNIS;36.8362415;10.2113643;5.0;;http://www.promofoodtunisie.com/;;+216 71 206 597
+OB-00313;Cabinet Dr Ben Abderrahmen Mohamed;doctor;Pediatrician;MONASTIR;35.7725985;10.8246012;5.0;29.0;;;+216 92 222 998
+OB-00314;PixelLand;marketing agency;Advertising agency;NABEUL;36.4556131;10.7294706;;;;;+216 50 757 072
+OB-00315;"Quincaillerie ""J'aime Ma Maison""";hardware store;Hardware store;ARIANA;36.8875968;10.183215;4.9;;;;+216 71 858 293
+OB-00316;Driving School Mechergui Rafik;driving school;Driving school;ARIANA;36.8543125;10.1378125;5.0;;;;+216 53 474 610
+OB-00317;Dr.Chellouf Chabbouh Wafa;doctor;Dermatologist;NABEUL;36.4523072;10.7312467;4.8;;;;+216 72 230 600
+OB-00318;Banque de l’Habitat;bank;Bank;ARIANA;36.8624589;10.1865305;4.0;;;;+216 71 127 705
+OB-00319;Garage Sofiane Haj sassi;auto repair;Auto repair shop;BEJA;36.7239371;9.1866856;;;;;+216 98 506 001
+OB-00320;Société mohamed kmiri;grossiste;Animal feed store;SILIANA;36.0689457;9.0287685;4.0;;;;+216 25 691 736
+OB-00321;Dentiste;dentist;Dentist;SFAX;34.7224827;10.718135;4.5;;;;+216 27 349 397
+OB-00322;Bureau d'ingénieur conseil Khalil Dridi;construction company;Home builder;KEF;36.175206;8.7072902;;;;;+216 78 226 728
+OB-00323;Jamila Lahdiri Beauty Villa;beauty salon;Hairdresser;ARIANA;36.8537241;10.1709203;4.4;;https://jamilalahdiri.com/;;+216 48 101 801
+OB-00324;Ste Univers Accueil;wholesaler;Wholesaler;NABEUL;36.4733161;10.7575125;5.0;;;;+216 31 407 070
+OB-00325;Aqua World & Servicing;usine;Water treatment supplier;ARIANA;36.8667317;10.2549136;4.2;;http://www.aquaworldservicing.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=6011831035032346551;;+216 98 511 119
+OB-00326;The House of Medina;hotel;;MANOUBA;36.7992342;10.1715296;;;;;+216 29 354 476
+OB-00327;مرطبات سلطانpatisserie SOLTAN;bakery;Pastry shop;ARIANA;36.8299497;10.112557;4.3;;;;+216 27 055 523
+OB-00328;Restaurant khsib 2 plus;cafe;Restaurant;KAIROUAN;35.6590999;10.0763663;4.4;;https://www.facebook.com/profile.php?id=61550683183994;;+216 55 552 184
+OB-00329;DR AMRI Abir;doctor;Doctor;JENDOUBA;36.5034713;8.7849359;5.0;;;;+216 97 376 224
+OB-00330;Lemdina Chess Academy أكاديمية لمدينة للشطرنج;school;Chess club;BEN AROUS;36.7488971;10.2524803;3.7;;https://www.facebook.com/profile.php?id=61567382626511;;+216 98 259 989
+OB-00331;Horizon voyage;travel agency;Travel agency;KEBILI;33.7102724;8.9720195;;;;;+216 27 138 026
+OB-00332;Cabinet Dr Barhoumi Nour;dentist;Dentist;JENDOUBA;36.5005813;8.7783392;;;;;+216 95 277 919
+OB-00333;Bureau Maitre Trabelsi Mohamed;law firm;Legal services;BEN AROUS;36.7568544;10.2442683;;;;;+216 71 428 682
+OB-00334;"MAGICAL ADVENTURES TRAVEL TUNISIA "" Agence de voyage MATT Booking""";travel agency;Travel agency;SOUSSE;35.8483172;10.609648;4.6;;https://matt.tn/;;+216 96 692 333
+OB-00335;Dar El Hamra MAHDIA;hotel;;MAHDIA;35.5079186;11.0771508;4.8;20.0;http://www.booking.com/hotel/tn/darelhamramahdia.fr.html;;+216 22 656 088
+OB-00336;Cabinet Dr. Tarek Barhoumi;doctor;Medical office;KAIROUAN;35.683754;10.0922416;4.7;;;;+216 77 279 313
+OB-00337;Depot al naseem ice cream gafsa;company;Ice cream equipment supplier;GAFSA;34.4212625;8.8084492;;;https://www.facebook.com/abdeljawed.abada.7?mibextid=ZbWKwL;;+216 97 688 742
+OB-00338;Link Store Nabeul;electronics store;Cell phone accessory store;NABEUL;36.4375768;10.6918308;5.0;;https://linkstore.tn/;;+216 24 194 235
+OB-00339;CTAMA El Mourouj 1;insurance company;Insurance agency;BEN AROUS;36.7343697;10.2102685;4.7;;https://www.ctama.com.tn/;;+216 58 342 441
+OB-00340;Everest Academy;school;Secondary school;MANOUBA;36.8204655;10.0779335;;;https://www.facebook.com/share/1BTwwehwJV/;;+216 71 601 685
+OB-00341;Bus station Kasserine;manufacturer;Bus company;KASSERINE;35.17771;8.8479689;3.0;;;;+216 77 472 210
+OB-00342;Tunisie Parasol;company;Manufacturer;MANOUBA;36.8196858;10.0854772;5.0;;http://www.tunisieparasol.com/;;+216 70 626 038
+OB-00343;Pancho Coffee Shop;restaurant;Coffee shop;BEN AROUS;36.7534147;10.2257782;4.9;;;;+216 96 880 234
+OB-00344;BH Bank GABES;bank;Bank;GABES;33.8861746;10.1015418;2.5;;http://bhbank.tn/;;+216 71 127 260
+OB-00345;Lemnara;restaurant;Restaurant;BIZERTE;37.2883442;9.8673849;3.5;;https://www.facebook.com/LemnaraFast107397531556112/;;+216 22 461 197
+OB-00346;Quantify Agency Tunisie;marketing agency;Marketing agency;TUNIS;36.7914324;10.1825398;5.0;;;;+216 58 950 225
+OB-00347;INVICTUS RESTAURANT;restaurant;Family restaurant;SOUSSE;35.854169;10.6160743;4.4;;;;+216 28 048 282
+OB-00348;Sharq Gharb Tourisme & Services;travel agency;Tour agency;KAIROUAN;35.6799482;10.1068725;5.0;;;;+216 77 227 999
+OB-00349;EMIRERRI TUNISIE SARL;manufacturer;Steel distributor;ARIANA;36.851852;10.1964495;;;http://emirerri.tn/;;+216 52 280 192

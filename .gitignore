@@ -1,0 +1,32 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Data
+# Training/client records must never be committed
+data/training/*
+!data/training/**/
+!data/training/**/.gitkeep
+
+# Authentication and account data
+data/auth/
+
+# Web
+# Keep web/dist so the app can run without Node
+web/node_modules/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

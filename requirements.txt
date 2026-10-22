@@ -1,0 +1,17 @@
+# Inference + API (what `python run.py serve` needs)
+scikit-learn==1.9.1        # must match the version used to save models/best_model.joblib
+lightgbm>=4.7              # macOS: needs OpenMP (`brew install libomp`, or use environment.yml)
+pandas>=2.2
+numpy>=2.0
+joblib>=1.4
+fastapi>=0.115
+uvicorn>=0.30
+
+# Tests
+pytest>=8.0
+httpx>=0.27
+
+# Training pipeline only (training/*.py)
+rapidfuzz>=3.0
+openpyxl>=3.1
+matplotlib>=3.8

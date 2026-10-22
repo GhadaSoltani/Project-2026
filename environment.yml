@@ -1,0 +1,19 @@
+# Recommended on macOS: conda-forge ships LightGBM with OpenMP included.
+#   conda env create -p ./.venv -f environment.yml
+name: prospect-scoring
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - scikit-learn=1.9.1
+  - lightgbm>=4.7
+  - pandas
+  - numpy
+  - joblib
+  - fastapi
+  - uvicorn
+  - pytest
+  - httpx
+  - rapidfuzz
+  - openpyxl
+  - matplotlib

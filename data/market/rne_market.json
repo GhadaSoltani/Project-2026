@@ -1,0 +1,40 @@
+{
+  "source": "RNE market study (Sprint 1): companies registered between 2023 and 2025, classified into eight sectors by the RNE pipeline.",
+  "period": "2023-2025",
+  "sectors": [
+    {"sector": "Manufacturing", "share": 31.2, "change_pp": 0.9},
+    {"sector": "Retail & Trade", "share": 24.1, "change_pp": 3.4},
+    {"sector": "Services & ICT", "share": 15.0, "change_pp": -0.2},
+    {"sector": "Tourism & Hospitality", "share": 10.5, "change_pp": -1.3},
+    {"sector": "Transport & Logistics", "share": 6.3, "change_pp": -0.7},
+    {"sector": "Healthcare", "share": 4.7, "change_pp": -0.7},
+    {"sector": "Education & Training", "share": 4.4, "change_pp": -1.3},
+    {"sector": "Financial Services", "share": 3.8, "change_pp": -0.1}
+  ],
+  "governorates": [
+    {"governorate": "Tunis", "share": 17.2, "greater_tunis": true},
+    {"governorate": "Sfax", "share": 15.2, "greater_tunis": false},
+    {"governorate": "Sousse", "share": 10.7, "greater_tunis": false},
+    {"governorate": "Monastir", "share": 7.9, "greater_tunis": false},
+    {"governorate": "Ariana", "share": 7.8, "greater_tunis": true},
+    {"governorate": "Ben Arous", "share": 7.5, "greater_tunis": true},
+    {"governorate": "Nabeul", "share": 5.9, "greater_tunis": false},
+    {"governorate": "Manouba", "share": 4.7, "greater_tunis": true},
+    {"governorate": "Bizerte", "share": 4.2, "greater_tunis": false},
+    {"governorate": "Mahdia", "share": 3.1, "greater_tunis": false},
+    {"governorate": "Kairouan", "share": 3.0, "greater_tunis": false},
+    {"governorate": "Gabes", "share": 2.2, "greater_tunis": false},
+    {"governorate": "Beja", "share": 1.6, "greater_tunis": false},
+    {"governorate": "Medenine", "share": 1.5, "greater_tunis": false},
+    {"governorate": "Jendouba", "share": 1.3, "greater_tunis": false},
+    {"governorate": "Kasserine", "share": 1.2, "greater_tunis": false},
+    {"governorate": "Zaghouan", "share": 1.0, "greater_tunis": false},
+    {"governorate": "Gafsa", "share": 0.8, "greater_tunis": false},
+    {"governorate": "Sidi Bouzid", "share": 0.7, "greater_tunis": false},
+    {"governorate": "Tozeur", "share": 0.6, "greater_tunis": false},
+    {"governorate": "Kebili", "share": 0.6, "greater_tunis": false},
+    {"governorate": "Kef", "share": 0.6, "greater_tunis": false},
+    {"governorate": "Tataouine", "share": 0.4, "greater_tunis": false},
+    {"governorate": "Siliana", "share": 0.4, "greater_tunis": false}
+  ]
+}
